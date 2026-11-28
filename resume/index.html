@@ -429,6 +429,7 @@ const modes={
   projects:[
    ["Olist E-commerce Analytics","고객·주문·품목·결제·리뷰·판매자 데이터를 결합해 Seller 확보, 고객 유지, 배송 운영 문제를 분석했습니다. order item과 payment의 다중 행을 그대로 병합하면 주문이 중복 증식하는 문제를 확인해 분석 목적에 따라 unique order/customer 기준을 다시 정했습니다. 재구매 고객 비중 약 1.6%, 배송기간과 리뷰의 Spearman 상관계수 -0.22를 확인했습니다. 고객 유지 지표 모니터링과 배송 지연 구간 점검을 개선 과제로 제안했습니다.","https://github.com/ryemso/olist-ecommerce-analytics"],
    ["Port Problem Solving · 선박 식별 AI","표기가 다른 항만 기록을 표준 선박 ID와 연결하는 Entity Matching 문제를 해결했습니다. 문자열 유사도만으로는 비슷한 후보를 구분하기 어려워 후보 생성과 최종 재순위를 분리하고, 문자·발음·메타데이터·E5 임베딩을 결합했습니다. LightGBM·CatBoost·pairwise reranking과 leakage-aware group validation을 적용해 DACON Public 0.8011 → 0.9357까지 개선했습니다.","https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md"],
+   ["SQL · Product Analytics 연습 예제","Olist 분석의 주문 중복 문제를 재현한 합성 데이터 SQL 예제입니다. 주문별 선집계 후 JOIN, 고유 고객 재구매율, CTE와 LAG를 이용한 월별 주문 변화율 계산을 구성했습니다. 기존 실무 경험과 구분한 신규 학습용 예제입니다.","https://github.com/ryemso/Portpolio/blob/main/examples/product-analytics.sql"],
    ["인지장애 경험 예측","50세 이상 생활습관·수면·스트레스 데이터를 이용한 불균형 이진분류 프로젝트입니다. 위험군을 놓치는 False Negative 비용을 고려해 Accuracy보다 Recall을 우선 지표로 두고 Logistic/KNN/SVM/RF/Boosting 계열, SMOTE, Stacking, Optuna, Threshold 조정을 비교했습니다. 프로젝트 기록상 양성 Recall을 0.72 → 0.78 수준으로 개선했지만 Precision 하락도 함께 확인해 단일 지표 최적화의 한계를 정리했습니다.","https://github.com/ryemso/cognitive-impairment-prediction"]
   ],
   principle:"문제 정의 → 지표·분석 단위 정의 → 원천 데이터 검증 → 분석 / 모델링 → 결과 재검증 → 다음 행동"
