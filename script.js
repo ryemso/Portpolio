@@ -61,8 +61,7 @@ const profile = {
       links: [
         ["Repository", "https://github.com/ryemso/olist-ecommerce-analytics"],
         ["Notebook", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/notebooks/01_olist_analysis.ipynb"],
-        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"],
-        ["SQL Practice", "https://github.com/ryemso/Portpolio/blob/main/examples/product-analytics.sql"]
+        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"]
       ],
       flow: [
         ["01 · Problem", "Marketplace 성장 관점에서 Seller 확보, 고객 유지, 배송 운영 문제를 각각 정의했습니다."],
@@ -146,6 +145,7 @@ const profile = {
         eyebrow: "MONGODB / DATA WORK",
         title: "실제로 사용한 데이터 작업",
         items: [
+          ["SQL 학습 기록", "프로그래머스 Lv.4에서 재귀 CTE, JOIN, UNION ALL로 부모·자식 계층의 3세대 레코드를 추출했습니다. 실무 데이터 집계는 MongoDB 기반입니다."],
           ["Source Discovery", "필요한 식별자가 없는 데이터 원천을 그대로 쓰지 않고 결제·행동 분석에 적합한 원천을 다시 찾았습니다."],
           ["Join & Aggregation", "$lookup, $group, $match, $project, $map, $dateTrunc, $unwind를 활용해 사용자 단위 분석 데이터를 구성했습니다."],
           ["User-level Metrics", "활성, 결제·재결제, 초대, 추천 반응처럼 중복 이벤트의 영향을 받는 지표를 Unique User 기준으로 계산했습니다."],
@@ -192,6 +192,7 @@ const profile = {
         eyebrow: "MONGODB / DATA WORK",
         title: "What I actually did with the data",
         items: [
+          ["SQL Practice", "Programmers Level 4: recursive CTE, JOIN and UNION ALL to retrieve third-generation records. Production analytics used MongoDB."],
           ["Source Discovery", "When a source lacked the identifiers needed for analysis, I traced the appropriate payment or behavior source instead of forcing the join."],
           ["Join & Aggregation", "Used $lookup, $group, $match, $project, $map, $dateTrunc, and $unwind to build user-level analytical datasets."],
           ["User-level Metrics", "Calculated activity, payment, repeat-payment, referral, and recommendation-response metrics on a unique-user basis."],
@@ -208,7 +209,7 @@ const profile = {
 
   skills: {
     analyst: [
-      { name: "SQL", detail: "JOIN · Subquery · CTE/WITH · Window Function", evidence: "SQL 학습 및 공개 예제: 주문 단위 집계·고객 재구매·월별 변화" },
+      { name: "SQL", detail: "WITH RECURSIVE · JOIN · UNION ALL", evidence: "프로그래머스 Lv.4 특정 세대의 대장균 찾기 — 부모·자식 관계의 계층 탐색" },
       { name: "MongoDB", detail: "Aggregation Pipeline · $lookup · $group · $dateTrunc", evidence: "실제 서비스 행동·결제·추천 로그 분석" },
       { name: "Product Analytics", detail: "Amplitude · Retention · Cohort · AARRR", evidence: "재방문·사용자군·서비스 지표 분석" },
       { name: "Python", detail: "Pandas · Scikit-learn · 분석 자동화", evidence: "전처리·리포팅·고급 분석" },
@@ -216,7 +217,7 @@ const profile = {
       { name: "Advanced Analysis", detail: "Classification · Forecasting · ML/DL", evidence: "필요할 때 확장 가능한 보조 분석 역량" }
     ],
     strategy: [
-      { name: "SQL", detail: "JOIN · CTE · Window Function", evidence: "SQL 학습 및 공개 예제: 주문 단위 집계·고객 재구매·월별 변화" },
+      { name: "SQL", detail: "WITH RECURSIVE · JOIN · UNION ALL", evidence: "프로그래머스 Lv.4 계층형 데이터 탐색 학습 기록" },
       { name: "Business Analytics", detail: "Demand · Conversion · Segmentation", evidence: "수요·운영·고객 문제 분석" },
       { name: "Python", detail: "Pandas · Scikit-learn", evidence: "정량 검증과 자동화" },
       { name: "BI", detail: "Tableau · Excel · GA4", evidence: "의사결정용 시각화와 보고" },
@@ -224,7 +225,7 @@ const profile = {
       { name: "Advanced Analysis", detail: "Classification · Forecasting", evidence: "리스크·수요 예측 검증" }
     ],
     advanced: [
-      { name: "SQL", detail: "JOIN · Subquery · CTE/WITH · Window Functions", evidence: "SQL practice: order-grain aggregation, repeat purchase and monthly trends" },
+      { name: "SQL", detail: "WITH RECURSIVE · JOIN · UNION ALL", evidence: "Programmers Level 4: recursive traversal of parent-child records" },
       { name: "MongoDB", detail: "Aggregation Pipeline · $lookup · $group · $dateTrunc", evidence: "Real service behavior, payment, and recommendation logs" },
       { name: "Product Analytics", detail: "Amplitude · Retention · Cohort · AARRR", evidence: "Revisit, segmentation, and product metrics" },
       { name: "Python", detail: "Pandas · Scikit-learn · Automation", evidence: "Preprocessing, reporting, advanced analysis" },
@@ -232,7 +233,7 @@ const profile = {
       { name: "Advanced Analysis", detail: "Classification · Forecasting · ML/DL", evidence: "Supporting analytical capability" }
     ],
     lotte: [
-      { name: "Data Integration", detail: "MongoDB · SQL · Python · Aggregation", evidence: "여러 로그 원천과 연결 필드를 확인해 사용자 단위 분석 데이터 구성" },
+      { name: "Data Integration", detail: "MongoDB · Python · Aggregation", evidence: "여러 로그 원천과 연결 필드를 확인해 사용자 단위 분석 데이터 구성" },
       { name: "Identity Resolution", detail: "Normalization · Candidate Retrieval · Reranking", evidence: "표기가 다른 레코드를 표준 ID에 연결한 entity matching 공모전 경험" },
       { name: "Customer Analytics", detail: "Unique User · Retention · Cohort · Segmentation", evidence: "서비스 행동 로그와 이커머스 고객 데이터를 기준 단위별로 분석" },
       { name: "Recommendation Analytics", detail: "Exposure · Candidate Pool · Coverage", evidence: "추천 로그의 사용자 단위 노출 편중과 후보군 커버리지 분석" },
@@ -302,8 +303,7 @@ const profile = {
       links: [
         ["Repository", "https://github.com/ryemso/olist-ecommerce-analytics"],
         ["Notebook", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/notebooks/01_olist_analysis.ipynb"],
-        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"],
-        ["SQL Practice", "https://github.com/ryemso/Portpolio/blob/main/examples/product-analytics.sql"]
+        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"]
       ],
       lotte: true
     },
