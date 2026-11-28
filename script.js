@@ -38,8 +38,8 @@ const profile = {
       eyebrow: "DARE · DATA ANALYSIS INTERNSHIP",
       title: "실제 서비스 사용자 행동 로그 분석",
       intro: "MongoDB의 사용자·방문·노출·추천·결제·초대 로그를 직접 확인해 분석 기준을 정의하고, 잘못된 데이터 원천을 검증·수정하며 서비스 지표를 산출했습니다.",
-      resultLabel: "ROLE",
-      resultValue: "Raw Logs → Metric Definition → Validation → Decision Support",
+      resultLabel: "ANALYTICAL OUTPUT",
+      resultValue: "Validated Metrics · Exposure & Coverage Diagnosis",
       tags: ["MongoDB Aggregation", "Python", "Amplitude", "Product Metrics", "Data Validation"],
       href: "https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/README.md",
       linkLabel: "View Case Study",
@@ -68,15 +68,15 @@ const profile = {
         ["02 · Validate", "order item과 payment의 다중 행 때문에 생길 수 있는 n:n merge 증식을 확인하고 분석 단위를 다시 정리했습니다."],
         ["03 · Seller", "카테고리 주문 비중, Seller-주문 관계, 경쟁도와 성장 카테고리를 비교해 모집 후보를 탐색했습니다."],
         ["04 · Customer", "재구매 흐름과 Review Score를 비교하고 배송기간과 만족도의 관계를 검토했습니다."],
-        ["05 · Action", "관측 데이터의 상관·회귀 결과를 인과효과로 과장하지 않고 Seller·운영 개선의 우선순위로 정리했습니다."]
+        ["05 · Action", "상위 10개 카테고리의 주문 비중 약 65%, 재구매 고객 약 1.6%, 배송기간과 리뷰의 상관계수 -0.22를 바탕으로 Seller 모집·고객 유지·배송 점검 과제를 제안했습니다."]
       ]
     },
     advanced: {
       eyebrow: "DARE · DATA ANALYSIS INTERNSHIP",
       title: "Product Analytics with Real User Behavior Logs",
       intro: "Inspected MongoDB collections, defined metric logic, validated data sources, and analyzed activity, referrals, recommendation exposure, payments, and retention/cohort behavior.",
-      resultLabel: "ROLE",
-      resultValue: "Raw Logs → Metric Definition → Validation → Decision Support",
+      resultLabel: "ANALYTICAL OUTPUT",
+      resultValue: "Validated Metrics · Exposure & Coverage Diagnosis",
       tags: ["MongoDB Aggregation", "Python", "Amplitude", "Product Metrics", "Data Validation"],
       href: "https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/README.md",
       linkLabel: "View Case Study",
@@ -120,11 +120,11 @@ const profile = {
       ],
       validation: {
         eyebrow: "DATA VALIDATION",
-        title: "직관적으로 이상한 숫자를 그대로 쓰지 않았습니다.",
+        title: "원천 데이터 재검증으로 지표 오류 수정",
         before: "Wrong source",
         after: "Verified source",
         unit: "",
-        text: "운영 화면과 맞지 않는 지표가 나오면 값을 설명으로 합리화하지 않고, 사용한 로그의 의미와 프로필 필드를 다시 확인해 원천을 수정한 뒤 재계산했습니다."
+        text: "운영 화면과 불일치한 지표의 로그 의미와 프로필 필드를 추적하고 적합한 원천으로 교체해 재계산했습니다. 이후 분석에 사용할 지표의 기준을 정리했습니다."
       },
       referral: {
         eyebrow: "PRODUCT METRIC",
@@ -207,7 +207,7 @@ const profile = {
 
   skills: {
     analyst: [
-      { name: "SQL", detail: "JOIN · Subquery · CTE/WITH · Window Function", evidence: "분석 데이터셋 구성과 지표 집계" },
+      { name: "SQL", detail: "JOIN · Subquery · CTE/WITH · Window Function", evidence: "SQL 학습 및 공개 예제: 주문 단위 집계·고객 재구매·월별 변화" },
       { name: "MongoDB", detail: "Aggregation Pipeline · $lookup · $group · $dateTrunc", evidence: "실제 서비스 행동·결제·추천 로그 분석" },
       { name: "Product Analytics", detail: "Amplitude · Retention · Cohort · AARRR", evidence: "재방문·사용자군·서비스 지표 분석" },
       { name: "Python", detail: "Pandas · Scikit-learn · 분석 자동화", evidence: "전처리·리포팅·고급 분석" },
@@ -215,7 +215,7 @@ const profile = {
       { name: "Advanced Analysis", detail: "Classification · Forecasting · ML/DL", evidence: "필요할 때 확장 가능한 보조 분석 역량" }
     ],
     strategy: [
-      { name: "SQL", detail: "JOIN · CTE · Window Function", evidence: "지표 집계와 E-commerce 분석" },
+      { name: "SQL", detail: "JOIN · CTE · Window Function", evidence: "SQL 학습 및 공개 예제: 주문 단위 집계·고객 재구매·월별 변화" },
       { name: "Business Analytics", detail: "Demand · Conversion · Segmentation", evidence: "수요·운영·고객 문제 분석" },
       { name: "Python", detail: "Pandas · Scikit-learn", evidence: "정량 검증과 자동화" },
       { name: "BI", detail: "Tableau · Excel · GA4", evidence: "의사결정용 시각화와 보고" },
@@ -223,7 +223,7 @@ const profile = {
       { name: "Advanced Analysis", detail: "Classification · Forecasting", evidence: "리스크·수요 예측 검증" }
     ],
     advanced: [
-      { name: "SQL", detail: "JOIN · Subquery · CTE/WITH · Window Functions", evidence: "Analytical datasets and metric aggregation" },
+      { name: "SQL", detail: "JOIN · Subquery · CTE/WITH · Window Functions", evidence: "SQL practice: order-grain aggregation, repeat purchase and monthly trends" },
       { name: "MongoDB", detail: "Aggregation Pipeline · $lookup · $group · $dateTrunc", evidence: "Real service behavior, payment, and recommendation logs" },
       { name: "Product Analytics", detail: "Amplitude · Retention · Cohort · AARRR", evidence: "Revisit, segmentation, and product metrics" },
       { name: "Python", detail: "Pandas · Scikit-learn · Automation", evidence: "Preprocessing, reporting, advanced analysis" },
@@ -611,7 +611,7 @@ function renderLotteEvidence() {
       <article class="case-card">
         <div class="mini-label">RECOMMENDATION ANALYTICS · DARE</div>
         <h3>추천 결과가 누구에게 얼마나 노출되는지 사용자 단위로 봤습니다.</h3>
-        <p>추천 모델 자체를 개발·운영한 경험으로 과장하지 않고, 실제 추천 노출 로그를 피노출 사용자 기준으로 재구성해 노출 편중과 후보군 커버리지를 분석한 경험을 제시합니다.</p>
+        <p>실제 추천 노출 로그를 피노출 사용자 기준으로 재구성하고 노출 편중과 후보군 커버리지를 분석했습니다.</p>
         <div class="amplitude-tags"><span>Exposure</span><span>Coverage</span><span>Candidate Pool</span><span>Product Metrics</span></div>
       </article>
     </div>
