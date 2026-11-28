@@ -61,7 +61,8 @@ const profile = {
       links: [
         ["Repository", "https://github.com/ryemso/olist-ecommerce-analytics"],
         ["Notebook", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/notebooks/01_olist_analysis.ipynb"],
-        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"]
+        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"],
+        ["SQL Practice", "https://github.com/ryemso/Portpolio/blob/main/examples/product-analytics.sql"]
       ],
       flow: [
         ["01 · Problem", "Marketplace 성장 관점에서 Seller 확보, 고객 유지, 배송 운영 문제를 각각 정의했습니다."],
@@ -301,7 +302,8 @@ const profile = {
       links: [
         ["Repository", "https://github.com/ryemso/olist-ecommerce-analytics"],
         ["Notebook", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/notebooks/01_olist_analysis.ipynb"],
-        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"]
+        ["Pipeline", "https://github.com/ryemso/olist-ecommerce-analytics/blob/main/src/preprocessing.py"],
+        ["SQL Practice", "https://github.com/ryemso/Portpolio/blob/main/examples/product-analytics.sql"]
       ],
       lotte: true
     },
