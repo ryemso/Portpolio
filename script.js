@@ -145,7 +145,6 @@ const profile = {
         eyebrow: "MONGODB / DATA WORK",
         title: "실제로 사용한 데이터 작업",
         items: [
-          ["SQL 학습 기록", "프로그래머스 Lv.4에서 재귀 CTE, JOIN, UNION ALL로 부모·자식 계층의 3세대 레코드를 추출했습니다. 실무 데이터 집계는 MongoDB 기반입니다."],
           ["Source Discovery", "필요한 식별자가 없는 데이터 원천을 그대로 쓰지 않고 결제·행동 분석에 적합한 원천을 다시 찾았습니다."],
           ["Join & Aggregation", "$lookup, $group, $match, $project, $map, $dateTrunc, $unwind를 활용해 사용자 단위 분석 데이터를 구성했습니다."],
           ["User-level Metrics", "활성, 결제·재결제, 초대, 추천 반응처럼 중복 이벤트의 영향을 받는 지표를 Unique User 기준으로 계산했습니다."],
@@ -192,7 +191,6 @@ const profile = {
         eyebrow: "MONGODB / DATA WORK",
         title: "What I actually did with the data",
         items: [
-          ["SQL Practice", "Programmers Level 4: recursive CTE, JOIN and UNION ALL to retrieve third-generation records. Production analytics used MongoDB."],
           ["Source Discovery", "When a source lacked the identifiers needed for analysis, I traced the appropriate payment or behavior source instead of forcing the join."],
           ["Join & Aggregation", "Used $lookup, $group, $match, $project, $map, $dateTrunc, and $unwind to build user-level analytical datasets."],
           ["User-level Metrics", "Calculated activity, payment, repeat-payment, referral, and recommendation-response metrics on a unique-user basis."],
@@ -709,6 +707,7 @@ function renderSkills(key) {
       <h3>${item.name}</h3>
       <strong>${item.detail}</strong>
       <p>${item.evidence}</p>
+      ${item.name === "SQL" ? `<a href="https://github.com/ryemso/code_test/tree/main/프로그래머스/4/301650.%E2%80%85특정%E2%80%85세대의%E2%80%85대장균%E2%80%85찾기" target="_blank" rel="noopener noreferrer">SQL 학습 코드 ↗</a>` : item.name === "MongoDB" ? `<a href="https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/examples/anonymized_aggregation.js" target="_blank" rel="noopener noreferrer">Aggregation 예제 ↗</a>` : ""}
     `;
     grid.appendChild(card);
   });
