@@ -307,7 +307,7 @@ const profile = {
     },
     {
       koTitle: "Port Problem Solving · 선박 식별 AI",
-      period: "2026.10.26 — 2026.11.03",
+      period: "2026.10.12 — 2026.11.03",
       enTitle: "Port Problem Solving · Vessel Entity Matching",
       koDesc: "표기가 다른 항만 기록을 표준 선박 ID에 연결하는 entity matching 공모전 프로젝트입니다. 문자열·발음·메타데이터·E5 임베딩과 후보 재순위를 결합하고, 원본 그룹 분리와 행 독립 검증을 유지했습니다.",
       enDesc: "Matched noisy multilingual port records to canonical vessel IDs using string, phonetic, metadata, E5 embedding, and candidate reranking with leakage-aware validation.",
