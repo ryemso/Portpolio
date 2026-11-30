@@ -16,7 +16,7 @@ profile.versions = {
 };
 
 profile.mainProjects.ai = {
-  period: "2026.10.26 — 2026.11.03",
+  period: "2026.10.12 — 2026.11.03",
   eyebrow: "MAIN AI / ML CASE · VESSEL ENTITY MATCHING",
   title: "표기가 다른 항만 기록을 표준 선박 ID로 연결한 선박 식별 AI",
   intro: "한글·영문·오탈자·축약·발음·숫자 표기 차이가 섞인 항만 기록을 표준 선박 카탈로그 ID에 연결했습니다. 문자열 유사도 하나에 의존하지 않고 후보 생성과 후보 재순위를 분리하고, 임베딩·메타데이터·역방향 특징을 결합했습니다.",
