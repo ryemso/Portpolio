@@ -58,7 +58,7 @@ FDE 웹 버전에서는 **Implemented / Verified in Tests / Not Yet Validated in
 - [LendingClub Credit Risk](https://github.com/ryemso/lendingclub-credit-risk) — 불균형 분류 · 모델 비교 · SHAP
 
 ### AI / ML
-- [Port Problem Solving · 선박 식별 AI](https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md): **2026.10.26–2026.11.03** (개발·결과 기록 기준) · Entity Matching · Candidate Retrieval · E5 · Ranking, DACON Public 0.8011 → 0.9357
+- [Port Problem Solving · 선박 식별 AI](https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md): **2026.10.12–2026.11.03** (시작일 사용자 확인·최종 결과 기록 기준) · Entity Matching · Candidate Retrieval · E5 · Ranking, DACON Public 0.8011 → 0.9357
 - [Heat Demand Forecasting](https://github.com/ryemso/heat-demand-forecasting): BiLSTM / CNN-LSTM / Attention, RMSE 21.7 → 17.2
 - [Cognitive Impairment Prediction](https://github.com/ryemso/cognitive-impairment-prediction): Ensemble / Optuna / Threshold Optimization, Recall 0.72 → 0.78
 - [Hanwoo Grade Prediction](https://github.com/ryemso/Hanwoo_ranke): **2026.06–2026.06.26** · CatBoost + XGBoost, Public Macro-F1 0.219
