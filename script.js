@@ -307,6 +307,7 @@ const profile = {
     },
     {
       koTitle: "Port Problem Solving · 선박 식별 AI",
+      period: "2026.10.26 — 2026.11.03",
       enTitle: "Port Problem Solving · Vessel Entity Matching",
       koDesc: "표기가 다른 항만 기록을 표준 선박 ID에 연결하는 entity matching 공모전 프로젝트입니다. 문자열·발음·메타데이터·E5 임베딩과 후보 재순위를 결합하고, 원본 그룹 분리와 행 독립 검증을 유지했습니다.",
       enDesc: "Matched noisy multilingual port records to canonical vessel IDs using string, phonetic, metadata, E5 embedding, and candidate reranking with leakage-aware validation.",
@@ -341,6 +342,7 @@ const profile = {
     },
     {
       koTitle: "한우 등급 예측",
+      period: "2026.06 — 2026.06.26",
       enTitle: "Hanwoo Grade Prediction",
       koDesc: "개체·혈통·농장/지역·기상 데이터를 결합해 16개 최종 등급을 예측했습니다. train에만 존재하는 도축 후 판정 변수의 누수 가능성을 제거하고 CatBoost·XGBoost 확률 앙상블로 재설계했습니다.",
       enDesc: "Predicted 16 final Hanwoo grades from individual, pedigree, farm/region, and weather data, removing train-only post-slaughter leakage risks and using a CatBoost/XGBoost probability ensemble.",
@@ -460,7 +462,7 @@ function renderMainProject(key) {
   document.getElementById("mainResultValue").textContent = data.resultValue;
   const mainSourceLinks = sourceLinksMarkup(data);
   document.getElementById("mainProjectTags").innerHTML =
-    data.tags.map(t => `<span class="meta-chip">${t}</span>`).join("") + mainSourceLinks;
+    (data.period ? `<span class="meta-chip">${data.period}</span>` : "") + data.tags.map(t => `<span class="meta-chip">${t}</span>`).join("") + mainSourceLinks;
 
   const flow = document.getElementById("mainFlow");
   flow.innerHTML = "";
@@ -687,6 +689,7 @@ function renderProjects(lang, key) {
     const result = lang === "en" ? p.resultEn : p.resultKo;
     card.innerHTML = `
       <h3>${title}</h3>
+      ${p.period ? `<p class="period-chip">${p.period}</p>` : ""}
       <p>${desc}</p>
       <div class="project-meta">
         <span class="meta-chip result-chip">${result}</span>
