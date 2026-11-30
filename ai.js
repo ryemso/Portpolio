@@ -16,6 +16,7 @@ profile.versions = {
 };
 
 profile.mainProjects.ai = {
+  period: "2026.10.26 — 2026.11.03",
   eyebrow: "MAIN AI / ML CASE · VESSEL ENTITY MATCHING",
   title: "표기가 다른 항만 기록을 표준 선박 ID로 연결한 선박 식별 AI",
   intro: "한글·영문·오탈자·축약·발음·숫자 표기 차이가 섞인 항만 기록을 표준 선박 카탈로그 ID에 연결했습니다. 문자열 유사도 하나에 의존하지 않고 후보 생성과 후보 재순위를 분리하고, 임베딩·메타데이터·역방향 특징을 결합했습니다.",
@@ -87,6 +88,7 @@ function renderAIEvidence() {
     <article class="case-card work-card">
       <div class="mini-label">DOMAIN / LEAKAGE REVIEW</div>
       <h3>한우 등급 예측 · Public Macro-F1 0.219</h3>
+      <p class="period-chip">2026.06 — 2026.06.26</p>
       <div class="work-grid">
         <div class="work-item"><strong>Leakage</strong><p>train에만 존재하는 도축 후 판정 변수를 실제 test에서 사용할 수 없는 정보로 보고 제거했습니다.</p></div>
         <div class="work-item"><strong>Model</strong><p>CatBoost와 XGBoost 예측 확률을 결합하고 C계열 과소예측 보정을 적용했습니다.</p></div>
@@ -129,6 +131,7 @@ renderProjects = function(lang, key) {
     const card = el("article", "project-card");
     card.innerHTML = `
       <h3>${p.koTitle}</h3>
+      ${p.period ? `<p class="period-chip">${p.period}</p>` : ""}
       <p>${p.koDesc}</p>
       <div class="project-meta">
         <span class="meta-chip result-chip">${p.resultKo}</span>
