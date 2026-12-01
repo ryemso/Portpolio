@@ -72,6 +72,15 @@ FDE 웹 버전에서는 **Implemented / Verified in Tests / Not Yet Validated in
 - 데이터 분석 및 마케팅 교육 · 2023.08–2023.11
 - 코드잇 대학생 코딩캠프 3기 · 2021.03.15–2021.04.13 · 수료
 
+## Shared project metadata and archive
+
+- `data/projects.js`: 공통 프로젝트 기간, 참여 형태, 기여도, 기술 스택, 성과, 증빙 링크. 사용자 확인 기여도이며 팀 성과와 구분합니다.
+- `archive.js`: 카테고리 필터, 직무별 프로젝트 카드 메타데이터 연결.
+- `index.html`: Project Archive / Learning Journal.
+- `resume/index.html`: 화면 및 인쇄용 프로젝트 메타데이터 연결.
+- 기존 직무별 상세 설명과 경력 정보는 별도 관리합니다. 미확인 기간은 추정하지 않습니다.
+- [Project Archive](https://ryemso.github.io/Portpolio/#archive) · [Learning Journal](https://ryemso.github.io/Portpolio/#learning)
+
 ## Files
 
 ```text
