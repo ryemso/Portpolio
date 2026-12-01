@@ -863,3 +863,6 @@ body.theme-fde .section-blue .contact-grid-simple {
 }
 body.theme-fde .main-result-box {background:linear-gradient(180deg,#ecf8f4,#d6eee8)}
 body.theme-fde .eyebrow {background:rgba(4,126,115,.085)}
+
+/* Project archive */
+.archive-filters{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}.archive-filter{font:inherit;font-size:14px;padding:8px 14px;border:1px solid #bac7d2;border-radius:20px;background:transparent;color:inherit;cursor:pointer}.archive-filter[aria-pressed=true]{background:#294d68;color:#fff;border-color:#294d68}.archive-filter:focus-visible{outline:2px solid #4081ad;outline-offset:3px}.archive-period{font-size:13px;font-weight:600;color:#54718a}.archive-note{font-size:12px;opacity:.85}.archive-result{display:block;margin:8px 0;font-size:14px}.archive-card{min-width:0}.archive-card a{overflow-wrap:anywhere}
