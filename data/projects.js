@@ -225,7 +225,7 @@ window.CAREER_PROJECTS = [
     "aliases": [
       "Tableau 카드"
     ],
-    "note": "사용자 보고 기여도 100% · 범위 미확인"
+    "note": "사용자 보고 기여도 100% · 범위 미확인 · 비공개 저장소"
   },
   {
     "id": "word",
@@ -242,7 +242,7 @@ window.CAREER_PROJECTS = [
     "aliases": [
       "Hidden Word"
     ],
-    "note": "사용자 보고 기여도 100% · 범위 미확인"
+    "note": "사용자 보고 기여도 100% · 범위 미확인 · 비공개 저장소"
   },
   {
     "id": "number",
@@ -259,7 +259,7 @@ window.CAREER_PROJECTS = [
     "aliases": [
       "숫자 순서"
     ],
-    "note": "사용자 보고 기여도 100% · 범위 미확인"
+    "note": "사용자 보고 기여도 100% · 범위 미확인 · 비공개 저장소"
   }
 ];
 window.projectRecord = name => window.CAREER_PROJECTS.find(p=>p.aliases.some(a=>String(name).includes(a)));
