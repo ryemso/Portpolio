@@ -279,6 +279,7 @@
 
 <section class="letter" id="cover-letter" aria-labelledby="letterTitle"><div class="letter-head"><div><small>Cover Letter · 자기소개서</small><h2 id="letterTitle"></h2></div><span class="muted">직무별 자기소개서</span></div><div id="letterItems"></div></section>
 </div>
+<script src="../data/projects.js?v=20261201-archive"></script>
 <script>
 
 const letters={
@@ -520,7 +521,7 @@ function render(mode){
  const dareNodes=()=>d.dare.map(x=>{const e=document.createElement("li");e.textContent=x;return e});
  document.getElementById("dare").replaceChildren(...dareNodes());
  document.getElementById("darePrint").replaceChildren(...dareNodes());
- const projectNodes=()=>d.projects.map(([name,desc,url])=>{const a=document.createElement("article");a.className="entry";const h=document.createElement("strong");h.textContent=name;const p=document.createElement("p");p.textContent=desc;const l=document.createElement("a");l.className="projectlink";l.href=url;l.target="_blank";l.rel="noopener";l.textContent="프로젝트 기록 ↗";a.append(h,p,l);return a});
+ const projectNodes=()=>d.projects.map(([name,desc,url])=>{const a=document.createElement("article");a.className="entry";const h=document.createElement("strong");h.textContent=name;const p=document.createElement("p");p.textContent=desc;const l=document.createElement("a");l.className="projectlink";l.href=url;l.target="_blank";l.rel="noopener";l.textContent="프로젝트 기록 ↗";a.append(h);const record=typeof projectRecord==="function"?projectRecord(name):null;if(record){const m=document.createElement("p");m.className="small muted";m.textContent=projectMetadata(record);a.append(m);const s=document.createElement("p");s.className="small";s.textContent=record.stack+" | "+record.result;a.append(s);}a.append(p,l);return a});
  document.getElementById("projects").replaceChildren(...projectNodes());
  document.getElementById("projectsPrint").replaceChildren(...projectNodes());
  document.querySelectorAll("[data-mode]").forEach(x=>{
