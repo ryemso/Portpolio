@@ -8,7 +8,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./style.css?v=20261124-fde1" />
+  <link rel="stylesheet" href="./style.css?v=20261201-archive" />
 </head>
 <body>
   <header class="topbar">
@@ -21,7 +21,9 @@
         <a href="#main-project">Main Case</a>
         <a href="#experience">Experience</a>
         <a href="#projects">Projects</a>
+        <a href="#archive">Archive</a>
         <a href="#strengths">Skills</a>
+        <a href="#learning">Learning</a>
         <a href="#education">Training</a>
         <a href="#contact">Contact</a>
         <a id="resumeNavLink" href="./resume/">Resume</a>
@@ -57,7 +59,7 @@
         <div class="section-head compact">
           <div>
             <div class="timeline-kicker">CAREER & LEARNING JOURNEY</div>
-            <h2>끊긴 공백보다, 이어진 과정</h2>
+            <h2>학력 · 실무 · 프로젝트 여정</h2>
             <p>학력·교육·인턴·프로젝트를 하나의 시간축으로 정리했습니다. 서로 다른 섹션에 흩어진 경험을 실제 진행 순서대로 볼 수 있습니다.</p>
           </div>
         </div>
@@ -201,6 +203,14 @@
       </div>
     </section>
 
+    <section class="section" id="archive">
+      <div class="wrap">
+        <div class="section-head compact"><div><h2>Project Archive</h2><p>분야별 전체 프로젝트 기록 · 기간, 참여 형태, 기여도, 기술과 결과. 팀 성과와 개인 기여도를 구분합니다.</p></div></div>
+        <div id="archiveFilters" class="archive-filters" aria-label="프로젝트 카테고리"></div>
+        <div id="archiveGrid" class="project-grid compact-grid"></div>
+      </div>
+    </section>
+
     <section class="section section-blue" id="strengths">
       <div class="wrap">
         <div class="section-head compact">
@@ -210,6 +220,17 @@
           </div>
         </div>
         <div class="strength-grid" id="strengthGrid"></div>
+      </div>
+    </section>
+
+    <section class="section" id="learning">
+      <div class="wrap">
+        <div class="section-head compact"><div><h2>Learning Journal</h2><p>직접 구현한 경험과 개념 학습을 구분하여 기록합니다.</p></div></div>
+        <div class="project-grid compact-grid">
+          <article class="project-card"><div class="mini-label">2026.12.01 · CONCEPTUAL KNOWLEDGE</div><h3>Databricks · Spark · RAG</h3><p>Lakehouse, Delta Lake, 분산 처리, Context Engineering 및 검색 증강 생성 구조 학습.</p><p>직접 Databricks 실행 및 독립 RAG 파이프라인 구현은 미검증.</p><a class="project-card-link" href="https://github.com/ryemso/Ryemso/blob/main/learning-notes/2026-12-01-databricks-rag.md">학습 기록 ↗</a></article>
+          <article class="project-card"><div class="mini-label">HANDS-ON PRACTICE</div><h3>SQL · 알고리즘</h3><p>프로그래머스 Lv.4 재귀 CTE 및 JOIN · Python 알고리즘 풀이.</p><a class="project-card-link" href="https://github.com/ryemso/code_test">풀이 기록 ↗</a></article>
+          <article class="project-card"><div class="mini-label">PROFESSIONAL EXPERIENCE</div><h3>MongoDB · Python · Amplitude</h3><p>실제 서비스 로그의 원천 검증과 사용자 단위 집계, Retention/Cohort 분석.</p><a class="project-card-link" href="https://github.com/ryemso/Ryemso/tree/main/case-studies/product-analytics-internship">실무 사례 ↗</a></article>
+        </div>
       </div>
     </section>
 
@@ -242,8 +263,10 @@
     김동현 Portfolio · Data Analyst · AI/ML · FDE
   </footer>
 
-  <script src="./script.js?v=20261130-projectdates2"></script>
-  <script src="./ai.js?v=20261130-projectdates2"></script>
-  <script src="./fde.js?v=20261130-projectdates2"></script>
+  <script src="./data/projects.js?v=20261201-archive"></script>
+  <script src="./script.js?v=20261201-archive"></script>
+  <script src="./ai.js?v=20261201-archive"></script>
+  <script src="./fde.js?v=20261201-archive"></script>
+  <script src="./archive.js?v=20261201-archive"></script>
 </body>
 </html>
