@@ -19,6 +19,7 @@
    add("p","",p.stack);
    add("strong","archive-result",p.result);
    add("p","archive-note",p.note);
+   root.append(card);
    if(p.url){const a=add("a","project-card-link",p.note.includes("비공개 저장소")?"GitHub 기록 (권한 필요) ↗":"GitHub 기록 ↗");a.href=p.url;a.target="_blank";a.rel="noopener noreferrer";}
   });
  }

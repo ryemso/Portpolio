@@ -349,7 +349,7 @@ const profile = {
       resultKo: "Public Macro-F1 0.219",
       resultEn: "Public Macro-F1 0.219",
       tags: ["Python", "CatBoost", "XGBoost", "Feature Engineering", "Multi-class"],
-      href: "https://github.com/ryemso/Hanwoo_ranke",
+      href: "https://github.com/ryemso/hanwoo-grade-prediction",
       linkLabel: "GitHub",
       lotte: true
     },

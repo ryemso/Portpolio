@@ -95,7 +95,7 @@ function renderAIEvidence() {
         <div class="work-item"><strong>Review</strong><p>직접 16개 등급을 맞히는 접근보다 육질·육량 등 도메인 결정 구조를 분리하는 방향이 필요하다는 회고를 남겼습니다.</p></div>
         <div class="work-item"><strong>Evidence</strong><p>공개 저장소에는 재현 가능한 pipeline과 프로젝트 로그·회고 문서를 남겼습니다.</p></div>
       </div>
-      <a class="project-source-link project-card-link" href="https://github.com/ryemso/Hanwoo_ranke" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
+      <a class="project-source-link project-card-link" href="https://github.com/ryemso/hanwoo-grade-prediction" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
     </article>
   `;
 }

@@ -28,7 +28,7 @@ window.CAREER_PROJECTS = [
     ],
     "stack": "Python · CatBoost · XGBoost",
     "result": "Public Macro-F1 0.210 → 0.219",
-    "url": "https://github.com/ryemso/Hanwoo_ranke",
+    "url": "https://github.com/ryemso/hanwoo-grade-prediction",
     "aliases": [
       "한우 등급 예측"
     ],
@@ -238,7 +238,7 @@ window.CAREER_PROJECTS = [
     ],
     "stack": "HTML · CSS · JavaScript · JSON",
     "result": "8×8 / 10×10 / 12×12 보드",
-    "url": "https://github.com/ryemso/descarte_word",
+    "url": "https://github.com/ryemso/hidden-word-game",
     "aliases": [
       "Hidden Word"
     ],
@@ -255,7 +255,7 @@ window.CAREER_PROJECTS = [
     ],
     "stack": "HTML · CSS · JavaScript",
     "result": "레벨별 숫자 기억 및 로컬 기록",
-    "url": "https://github.com/ryemso/-",
+    "url": "https://github.com/ryemso/number-sequence-memory-game",
     "aliases": [
       "숫자 순서"
     ],
