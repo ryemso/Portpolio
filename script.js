@@ -710,7 +710,7 @@ function renderSkills(key) {
       <h3>${item.name}</h3>
       <strong>${item.detail}</strong>
       <p>${item.evidence}</p>
-      ${item.name === "SQL" ? `<a href="https://github.com/ryemso/code_test/tree/main/프로그래머스/4/301650.%E2%80%85특정%E2%80%85세대의%E2%80%85대장균%E2%80%85찾기" target="_blank" rel="noopener noreferrer">SQL 학습 코드 ↗</a>` : item.name === "MongoDB" ? `<a href="https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/examples/anonymized_aggregation.js" target="_blank" rel="noopener noreferrer">Aggregation 예제 ↗</a>` : ""}
+      ${item.name === "SQL" ? `<a href="https://github.com/ryemso/code_test/tree/main/프로그래머스/4/301650.%E2%80%85특정%E2%80%85세대의%E2%80%85대장균%E2%80%85찾기" target="_blank" rel="noopener noreferrer">SQL 학습 코드 (접근 권한 필요) ↗</a>` : item.name === "MongoDB" ? `<a href="https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/examples/anonymized_aggregation.js" target="_blank" rel="noopener noreferrer">Aggregation 예제 ↗</a>` : ""}
     `;
     grid.appendChild(card);
   });
