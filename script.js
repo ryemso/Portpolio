@@ -25,7 +25,7 @@ const profile = {
     },
     lotte: {
   "label": "LOTTE HOTEL · DX / IT PLANNING",
-  "title": "현업의 요구를 IT 프로젝트로 구조화하고, 실행과 검증을 연결하는 DX 기획자",
+  "title": "호텔 운영의 요구를 이해하고, IT 프로젝트의 기획부터 안정화까지 연결하는 DX 기획자",
   "desc": "롯데호텔 I'M전형 DX 직무에 맞춰 서비스 운영 데이터 분석, IT 프로젝트 기획·실행, 이슈 관리와 검증, 의사결정 보고 경험을 연결했습니다. 호텔 IT 거버넌스·투자비·클라우드 운영·신규 호텔 오픈은 입사 후 적용할 과제로 구분합니다.",
   "theme": "lotte",
   "lang": "ko",
@@ -658,6 +658,14 @@ function renderLotteEvidence() {
     <div class="work-item"><strong>클라우드 인프라</strong><p>서비스 요구·가용성·보안·데이터 위치·운영 비용을 검토해 Public/Private Cloud 대안 비교. 사용량과 비용 기준 설정.</p></div>
     <div class="work-item"><strong>Pre-Opening</strong><p>Back System 요구 확인 → 파트너사 일정·선행 의존성 → 통합 테스트/UAT → 교육·인수 → 오픈 후 안정화.</p></div>
     <div class="work-item"><strong>경영진 보고</strong><p>목표 대비 진행률·예산·주요 리스크·의사결정 필요사항·다음 마일스톤을 한 페이지로 정리.</p></div>
+    </div></article>
+    <article class="case-card work-card"><div class="mini-label">PROPOSED DELIVERABLES · 가상 산출물 설계</div><h3>신규 호텔 오픈 프로젝트의 단계별 의사결정 기준</h3><p>실제 호텔 운영 정보나 예산 수치를 가정하지 않고, 직무 안내에 따라 관리할 산출물과 승인 기준을 설계했습니다.</p><div class="work-grid">
+    <div class="work-item"><strong>01 · 착수 / 타당성</strong><p>현업 요구사항, 적용 범위, 기대효과, CAPEX/OPEX 및 TCO 비교표. 승인 기준: 사업 필요성·예산·책임 범위 합의.</p></div>
+    <div class="work-item"><strong>02 · 계획 / 표준</strong><p>WBS, 담당자별 책임(RACI), 파트너 일정, 공통·예외 표준, 의존성 및 위험 등록부. 승인 기준: 주요 마일스톤과 변경 절차 합의.</p></div>
+    <div class="work-item"><strong>03 · 구축 / 통합</strong><p>시스템 연동, 권한·보안, 환경별 구성 관리, 주간 일정·이슈·비용 점검. 검토 기준: 핵심 연동 및 데이터 검증 결과.</p></div>
+    <div class="work-item"><strong>04 · 오픈 준비</strong><p>업무 시나리오별 UAT, 장애 대응 및 전환·복구 계획, 교육·파트너 인수인계. 승인 기준: 중대 결함 해결 및 운영 책임자 확인.</p></div>
+    <div class="work-item"><strong>05 · 안정화 / 운영 이관</strong><p>서비스 가용성·장애·운영비 추적, 미해결 이슈 담당자 지정, 운영 문서 이관. 종료 기준: 합의한 안정화 조건 충족.</p></div>
+    <div class="work-item"><strong>보고 체계</strong><p>마일스톤 달성률, 일정 편차, 예산 대비 집행·예상 비용, 주요 위험, 결함 현황과 의사결정 요청을 정기 보고. 기준값은 착수 시 현업과 합의.</p></div>
     </div></article>`;
 }
 
@@ -804,7 +812,7 @@ function renderCopy(key) {
 
   document.getElementById("projectsTitle").textContent = en ? "Selected Projects" : "Selected Projects";
   document.getElementById("projectSectionDesc").textContent =
-    lotte ? "프로젝트 실행 구조, 모델 검증, 데이터 기반 의사결정 및 시스템 구현 경험을 선별했습니다."
+    lotte ? "IT 프로젝트 실행 구조, 일정 내 검증, 운영 데이터 분석 및 시스템 구현 경험을 선별했습니다. 제안한 호텔 DX 산출물은 실제 수행 이력과 구분됩니다."
     : en ? "Supporting projects that show breadth without diluting the main product-analytics identity."
        : "대표 Product Analytics 경험을 중심에 두고, 분석·모델링·구현 역량을 보여주는 프로젝트는 보조 사례로 압축했습니다.";
 
