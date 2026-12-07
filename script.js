@@ -24,13 +24,19 @@ const profile = {
       heroStack: ["SQL", "Python", "Tableau", "GA4", "Amplitude"]
     },
     lotte: {
-      label: "LOTTE AX CHALLENGE · 롯데호텔",
-      title: "파편화된 고객 데이터를 하나의 고객 관점으로 연결하고, 맞춤 추천으로 이어가는 데이터 분석가",
-      desc: "롯데호텔 과제의 핵심인 브랜드·지점별 고객 데이터 통합과 통합 데이터 기반 맞춤 추천에 맞춰, 실제 서비스 로그 통합·고객 지표 정의·entity matching·추천 로그 분석 경험을 연결했습니다.",
-      theme: "lotte",
-      lang: "ko",
-      heroStack: ["Customer Data Integration", "Identity Resolution", "MongoDB / SQL", "Recommendation Analytics", "Data Validation"]
-    }
+  "label": "LOTTE HOTEL · DX / IT PLANNING",
+  "title": "현업의 요구를 IT 프로젝트로 구조화하고, 실행과 검증을 연결하는 DX 기획자",
+  "desc": "롯데호텔 I'M전형 DX 직무에 맞춰 서비스 운영 데이터 분석, IT 프로젝트 기획·실행, 이슈 관리와 검증, 의사결정 보고 경험을 연결했습니다. 호텔 IT 거버넌스·투자비·클라우드 운영·신규 호텔 오픈은 입사 후 적용할 과제로 구분합니다.",
+  "theme": "lotte",
+  "lang": "ko",
+  "heroStack": [
+    "IT Project Planning",
+    "KPI & Risk",
+    "IT Governance",
+    "Business Case",
+    "Cloud / TCO (학습·기획 관점)"
+  ]
+}
   },
 
   mainProjects: {
@@ -89,25 +95,55 @@ const profile = {
       ]
     },
     lotte: {
-      eyebrow: "LOTTE AX CHALLENGE 2026 · LOTTE HOTEL",
-      title: "호텔 고객 데이터 통합 및 맞춤 추천",
-      intro: "과제에서 요구하는 브랜드·지점별 파편화 고객 데이터 통합과 통합 데이터 기반 맞춤 추천을, 제가 실제로 수행한 데이터 원천 검증·사용자 단위 지표 설계·entity matching·추천 로그 분석 경험과 연결했습니다.",
-      resultLabel: "CHALLENGE FIT",
-      resultValue: "Integrate → Identify → Profile → Recommend → Validate",
-      tags: ["Customer Data Integration", "Identity Resolution", "Product Analytics", "Recommendation Analytics", "Data Validation"],
-      links: [
-        ["DARE Case Study", "https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/README.md"],
-        ["Entity Matching Case", "https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md"],
-        ["Olist Analytics", "https://github.com/ryemso/olist-ecommerce-analytics"]
-      ],
-      flow: [
-        ["01 · Integrate", "DARE에서 여러 MongoDB 컬렉션의 행동·결제·추천 로그를 확인하고, 분석에 필요한 연결 필드와 원천 데이터를 다시 찾아 사용자 단위 데이터로 구성했습니다."],
-        ["02 · Identify", "선박 식별 AI에서는 서로 다르게 기록된 대상을 표준 ID에 연결하는 entity matching 문제를 후보 생성·재순위로 분리해 해결했습니다. 고객 통합과 동일한 문제라고 주장하지 않고, 식별·매칭 문제를 다룬 경험으로 연결합니다."],
-        ["03 · Profile", "DARE와 Olist에서 Unique User·주문 단위·고객 단위를 먼저 정의하고, 중복 join과 잘못된 분모가 지표를 왜곡하지 않도록 분석 단위를 검증했습니다."],
-        ["04 · Recommend", "DARE에서 추천 모델을 직접 운영한 경험은 없지만 추천 노출 로그를 사용자 단위로 재구성하고, 노출 편중과 후보군 커버리지를 분석해 추천 영역의 데이터 문제를 진단했습니다."],
-        ["05 · Validate", "운영 맥락과 맞지 않는 값은 원천까지 다시 확인하고, 모델링 프로젝트에서는 leakage와 검증 단위를 점검해 결과를 재검증하는 방식을 유지했습니다."]
-      ]
-    }
+  "eyebrow": "LOTTE HOTEL · DX / IT PLANNING",
+  "title": "IT 프로젝트를 요구 정의부터 검증·인수인계까지 구조화",
+  "intro": "개인 프로젝트 My Little Office에서 목표를 작업 단위로 분해하고 실행 상태·승인·오류·복구를 설계했습니다. 선박 식별 공모전에서는 일정 내 성능 개선과 실험 기록을 관리했고, DARE에서는 현업 지표와 데이터 원천을 검증했습니다. 이 경험을 호텔 IT 프로젝트 기획과 관리의 기반으로 제시합니다.",
+  "resultLabel": "PROJECT MANAGEMENT APPROACH",
+  "resultValue": "Define → Plan → Execute → Validate → Handover",
+  "tags": [
+    "Scope & Milestone",
+    "KPI",
+    "Risk & Issue",
+    "Documentation",
+    "Approval"
+  ],
+  "links": [
+    [
+      "Workflow 설계",
+      "https://github.com/ryemso/my_little_office/blob/main/docs/EXECUTION.md"
+    ],
+    [
+      "선박 식별 Case Study",
+      "https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md"
+    ],
+    [
+      "DARE Case Study",
+      "https://github.com/ryemso/Ryemso/blob/main/case-studies/product-analytics-internship/README.md"
+    ]
+  ],
+  "flow": [
+    [
+      "01 · Define",
+      "DARE에서 분석 요청에 필요한 데이터 원천과 지표 정의를 검증하며 요구사항을 구체화했습니다."
+    ],
+    [
+      "02 · Plan",
+      "My Little Office에서 목표를 최대 6개 업무로 분해하고 순차 실행과 결과 전달 구조를 설계했습니다. 호텔 DX에서는 범위·산출물·일정·담당자 기준으로 확장하고 싶습니다."
+    ],
+    [
+      "03 · Execute",
+      "선박 식별에서 가설별 실험을 진행하고 성능과 실행 시간을 비교해 우선순위를 조정했습니다."
+    ],
+    [
+      "04 · Validate",
+      "승인·충돌 검사·백업 및 모델 검증 기준을 적용했습니다. 호텔 시스템 도입에서는 UAT·보안·운영 인수 기준으로 연결하겠습니다."
+    ],
+    [
+      "05 · Handover",
+      "실험 결과와 실패 기록, 실행 방법을 문서화했습니다. 신규 호텔 오픈에서는 파트너사 일정과 인수인계 체크리스트 관리로 확장하고 싶습니다."
+    ]
+  ]
+}
   },
 
   dareEvidence: {
@@ -231,13 +267,37 @@ const profile = {
       { name: "Advanced Analysis", detail: "Classification · Forecasting · ML/DL", evidence: "Supporting analytical capability" }
     ],
     lotte: [
-      { name: "Data Integration", detail: "MongoDB · Python · Aggregation", evidence: "여러 로그 원천과 연결 필드를 확인해 사용자 단위 분석 데이터 구성" },
-      { name: "Identity Resolution", detail: "Normalization · Candidate Retrieval · Reranking", evidence: "표기가 다른 레코드를 표준 ID에 연결한 entity matching 공모전 경험" },
-      { name: "Customer Analytics", detail: "Unique User · Retention · Cohort · Segmentation", evidence: "서비스 행동 로그와 이커머스 고객 데이터를 기준 단위별로 분석" },
-      { name: "Recommendation Analytics", detail: "Exposure · Candidate Pool · Coverage", evidence: "추천 로그의 사용자 단위 노출 편중과 후보군 커버리지 분석" },
-      { name: "Data Validation", detail: "Source Check · Join Validation · Leakage Check", evidence: "잘못된 원천, n:n join 증식, 모델 누수 가능성을 재검증" },
-      { name: "Modeling", detail: "LightGBM · CatBoost · XGBoost · Scikit-learn", evidence: "식별·분류 문제에서 모델 비교와 평가 기준 설계 경험" }
-    ]
+  {
+    "name": "IT 프로젝트 기획·관리",
+    "detail": "Scope · Work Breakdown · Milestone · KPI",
+    "evidence": "My Little Office 업무 분해·상태 관리 및 선박 실험 우선순위·결과 기록. 개인 프로젝트 기반 경험."
+  },
+  {
+    "name": "IT 거버넌스",
+    "detail": "Approval · Validation · Access · Change Control",
+    "evidence": "작업 사본·승인·충돌 검사·백업 설계 및 데이터 검증 기준 정의. 기업 IT 규정 수립은 학습·적용 과제."
+  },
+  {
+    "name": "기획 보고서",
+    "detail": "Business Question · Evidence · Decision",
+    "evidence": "DARE 지표 정의 및 검증, Olist 팀 분석·대시보드, 잘큼 보고 업무."
+  },
+  {
+    "name": "투자비·예산 이해",
+    "detail": "Business Case · CAPEX/OPEX · TCO (기획 관점)",
+    "evidence": "경영학 부전공과 분석 경험을 바탕으로 도입 비용·운영비·효과 비교를 학습할 계획. IT 예산 집행 실적 없음."
+  },
+  {
+    "name": "클라우드·인프라",
+    "detail": "Supabase · GitHub Pages · CI/CD",
+    "evidence": "개인 도구의 데이터 저장·웹 배포 구조 활용. 기업 Public/Private Cloud 운영·비용 최적화는 경험과 구분."
+  },
+  {
+    "name": "호텔 운영·협업",
+    "detail": "Service Workflow · Stakeholder · Pre-opening",
+    "evidence": "서비스 로그 분석과 현장 민원·운영 지원 경험. 호텔 시스템 및 파트너사 일정 관리 경험은 입사 후 배양."
+  }
+]
   },
 
   internships: {
@@ -580,66 +640,36 @@ function renderLotteEvidence() {
   const wrap = document.getElementById("caseEvidence");
   wrap.innerHTML = `
     <div class="metric-strip">
-      <div class="metric-tile"><strong>MongoDB</strong><span>Service Data Integration</span><small>행동·결제·추천 로그의 원천 및 연결 구조 검증</small></div>
-      <div class="metric-tile"><strong>Entity Matching</strong><span>Identity Resolution</span><small>서로 다른 표기의 레코드를 표준 ID로 연결</small></div>
-      <div class="metric-tile"><strong>Retention / Cohort</strong><span>Customer Analytics</span><small>사용자군과 재방문 행동 분석</small></div>
-      <div class="metric-tile"><strong>Join Validation</strong><span>Customer 360 Foundation</span><small>분석 단위와 중복 증식 점검</small></div>
+      <div class="metric-tile"><strong>6</strong><span>업무 배정 구조</span><small>My Little Office · 최대 작업 수</small></div>
+      <div class="metric-tile"><strong>0.8011 → 0.9357</strong><span>실험 KPI</span><small>선박 식별 Public 점수</small></div>
+      <div class="metric-tile"><strong>33</strong><span>보상 템플릿</span><small>Cat Hero · OCR 구현 범위</small></div>
+      <div class="metric-tile"><strong>DEFINE / VALIDATE</strong><span>데이터 기준</span><small>DARE 실무 지표 및 원천 검증</small></div>
     </div>
-
     <div class="case-grid two-col">
-      <article class="case-card">
-        <div class="mini-label">DATA INTEGRATION · DARE</div>
-        <h3>필요한 고객 정보가 한 곳에 없을 때 원천부터 다시 찾았습니다.</h3>
-        <p>행동·결제·추천 데이터가 서로 다른 MongoDB 컬렉션에 있을 때 분석 목적에 필요한 식별자와 연결 필드를 확인하고, 잘못 선택한 원천은 다시 찾아 사용자 단위 데이터셋으로 구성했습니다.</p>
-        <div class="amplitude-tags"><span>MongoDB</span><span>$lookup</span><span>Aggregation</span><span>Unique User</span></div>
-      </article>
-
-      <article class="case-card">
-        <div class="mini-label">IDENTITY RESOLUTION · PORT PROBLEM SOLVING</div>
-        <h3>다르게 기록된 대상을 하나의 표준 ID로 연결하는 문제를 다뤘습니다.</h3>
-        <p>한글·영문·오탈자·축약·발음 차이가 섞인 선박 기록을 표준 선박 ID에 연결했습니다. 호텔 고객 통합 경험 자체는 아니지만, 파편화된 레코드의 동일 대상을 식별하는 문제와 연결되는 기술적 경험입니다.</p>
-        <a class="project-source-link project-card-link" href="https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md" target="_blank" rel="noopener noreferrer">View Case Study ↗</a>
-      </article>
+      <article class="case-card"><div class="mini-label">01 · IT PROJECT PLANNING</div><h3>목표를 작업으로 분해하고 실행 상태를 관리</h3><p>My Little Office에서 업무 배정, 순차 실행, 승인, 결과 전달, 실패 단계 재개와 기록 관리를 설계했습니다. 개인 프로젝트의 구현·일부 모의 테스트 경험이며 기업 PM 수행 실적은 아닙니다.</p><a class="project-source-link project-card-link" href="https://github.com/ryemso/my_little_office">설계 및 실행 기록 ↗</a></article>
+      <article class="case-card"><div class="mini-label">02 · KPI / ISSUE MANAGEMENT</div><h3>검증 기준을 고정하고 결과를 비교</h3><p>선박 식별 공모전에서 후보 생성·재순위 실험을 비교하고 누수 위험과 실패 기록을 관리했습니다. 마감 내 최고 Public 0.9357을 기록했습니다.</p><a class="project-source-link project-card-link" href="https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md">실험 기록 ↗</a></article>
+      <article class="case-card"><div class="mini-label">03 · DATA GOVERNANCE / REPORTING</div><h3>현업 의사결정에 필요한 기준을 먼저 정의</h3><p>DARE에서 이벤트·기간·Unique User 기준과 원천 로그를 검증했습니다. Olist 팀 프로젝트에서는 중복 집계와 고객·배송 지표를 검토했습니다. IT 표준·보고 기준 설계에 연결할 수 있는 경험입니다.</p><a class="project-source-link project-card-link" href="https://github.com/ryemso/Ryemso/tree/main/case-studies/product-analytics-internship">실무 사례 ↗</a></article>
+      <article class="case-card"><div class="mini-label">04 · SYSTEM IMPLEMENTATION</div><h3>사용자 검수와 데이터 수집까지 고려한 도구</h3><p>Cat Hero에서 OCR 결과의 수정·검수, Supabase 수집 및 웹/Windows형 구현을 연결했습니다. 인식 실패와 운영 흐름을 함께 고려한 개인 도구이며 호텔 상용 시스템 구축 실적은 아닙니다.</p><a class="project-source-link project-card-link" href="https://github.com/ryemso/cat_hero_boss_reward">구현 기록 ↗</a></article>
     </div>
-
-    <div class="case-grid two-col">
-      <article class="case-card">
-        <div class="mini-label">CUSTOMER DATA · OLIST</div>
-        <h3>고객·주문·결제 데이터 결합에서 분석 단위를 먼저 검증했습니다.</h3>
-        <p>order item과 payment의 다중 행으로 주문이 중복 증식할 수 있는 구조를 확인하고, unique order와 고객 기준을 다시 정리한 뒤 고객 유지와 배송 경험을 분석했습니다.</p>
-        <a class="project-source-link project-card-link" href="https://github.com/ryemso/olist-ecommerce-analytics" target="_blank" rel="noopener noreferrer">View GitHub ↗</a>
-      </article>
-
-      <article class="case-card">
-        <div class="mini-label">RECOMMENDATION ANALYTICS · DARE</div>
-        <h3>추천 결과가 누구에게 얼마나 노출되는지 사용자 단위로 봤습니다.</h3>
-        <p>실제 추천 노출 로그를 피노출 사용자 기준으로 재구성하고 노출 편중과 후보군 커버리지를 분석했습니다.</p>
-        <div class="amplitude-tags"><span>Exposure</span><span>Coverage</span><span>Candidate Pool</span><span>Product Metrics</span></div>
-      </article>
-    </div>
-
-    <article class="case-card work-card">
-      <div class="mini-label">FIT TO LOTTE HOTEL CHALLENGE</div>
-      <h3>과제 요구와 제가 이미 해본 데이터 문제의 접점</h3>
-      <div class="work-grid">
-        <div class="work-item"><strong>Integrate</strong><p>파편화된 원천을 확인하고 사용자 단위로 연결하는 데이터 작업 경험.</p></div>
-        <div class="work-item"><strong>Identify</strong><p>서로 다른 표기의 레코드를 표준 ID로 연결하는 entity matching 경험.</p></div>
-        <div class="work-item"><strong>Understand</strong><p>Retention·Cohort·고객 유지·행동 지표를 사용자 기준으로 해석한 경험.</p></div>
-        <div class="work-item"><strong>Recommend</strong><p>추천 로그의 노출·후보군 구조를 분석한 경험을 바탕으로, 통합 고객 데이터 이후 추천 문제로 확장할 수 있는 기반.</p></div>
-      </div>
-    </article>
-  `;
+    <article class="case-card work-card"><div class="mini-label">PROPOSED HOTEL DX APPROACH · 입사 후 적용 구상</div><h3>신규 호텔 IT 시스템 도입을 위한 프로젝트 관리안</h3><p>직무 안내의 5개 수행 업무를 바탕으로 구성한 가상 기획 프레임이며 실제 롯데호텔 내부 시스템이나 예산을 가정하지 않습니다.</p><div class="work-grid">
+    <div class="work-item"><strong>IT 프로젝트 기획</strong><p>운영 부서 요구사항·범위·WBS·마일스톤·담당자·KPI·이슈 로그를 정의하고 정기적으로 점검.</p></div>
+    <div class="work-item"><strong>IT 표준 거버넌스</strong><p>직영·위탁·해외 운영별 공통/예외 기준, 승인권한·보안·변경 관리·검수 기준을 문서화.</p></div>
+    <div class="work-item"><strong>투자비·운영비</strong><p>초기 구축비, 계약·사용료·클라우드 비용, 유지보수 및 전환 비용을 구분해 TCO와 기대효과 비교. 실제 금액은 근거 확보 후 산정.</p></div>
+    <div class="work-item"><strong>클라우드 인프라</strong><p>서비스 요구·가용성·보안·데이터 위치·운영 비용을 검토해 Public/Private Cloud 대안 비교. 사용량과 비용 기준 설정.</p></div>
+    <div class="work-item"><strong>Pre-Opening</strong><p>Back System 요구 확인 → 파트너사 일정·선행 의존성 → 통합 테스트/UAT → 교육·인수 → 오픈 후 안정화.</p></div>
+    <div class="work-item"><strong>경영진 보고</strong><p>목표 대비 진행률·예산·주요 리스크·의사결정 필요사항·다음 마일스톤을 한 페이지로 정리.</p></div>
+    </div></article>`;
 }
 
 function renderEvidence(key) {
   const isEnglish = profile.versions[key].lang === "en";
   document.getElementById("caseEvidenceTitle").textContent =
-    key === "lotte" ? "Relevant Experience for LOTTE Hotel Challenge"
+    key === "lotte" ? "Evidence & Proposed DX Project Framework"
     : key === "strategy" ? "How the Analysis Became a Decision"
     : isEnglish ? "What I Actually Analyzed" : "실제로 분석한 것";
   document.getElementById("caseEvidenceDesc").textContent =
     key === "lotte"
-      ? "호텔 고객 데이터 통합·추천을 이미 수행했다고 주장하지 않고, 과제와 직접 연결되는 실제 데이터 경험만 골라 보여줍니다."
+      ? "실제 프로젝트 증빙과 롯데호텔 DX 업무에 적용할 기획 구상을 구분했습니다."
       : key === "strategy"
         ? "결과물을 많이 나열하기보다 실제 비즈니스 질문과 분석 흐름을 보여줍니다."
         : isEnglish
@@ -676,9 +706,9 @@ function renderProjects(lang, key) {
   const grid = document.getElementById("projectGrid");
   grid.innerHTML = "";
   const projects = key === "lotte"
-    ? ["Port Problem Solving · 선박 식별 AI", "Olist E-commerce Analytics", "50세 이상 인지장애 경험 여부 예측"]
+    ? ["Port Problem Solving · 선박 식별 AI", "Olist E-commerce Analytics"]
         .map(title => profile.projects.find(p => p.koTitle === title))
-        .filter(Boolean)
+        .filter(Boolean).concat([{koTitle:"My Little Office",enTitle:"My Little Office",koDesc:"목표 기반 업무 배정, 실행 상태·승인·충돌 검사·백업·결과 기록을 연결한 개인 AI 업무 시스템.",enDesc:"AI workflow system",resultKo:"최대 6개 업무 배정 · 일부 모의 테스트",resultEn:"Up to six tasks",tags:["Python","SQLite","Codex CLI","Workflow"],href:"https://github.com/ryemso/my_little_office",linkLabel:"GitHub"},{koTitle:"Cat Hero · OCR 보상 기록/정산",enTitle:"Cat Hero",koDesc:"이미지 인식, 사용자 검수, 데이터 수집, 웹/Windows형 구현과 테스트·배포 흐름을 설계.",enDesc:"OCR data collection",resultKo:"33개 템플릿 · 웹/Windows형",resultEn:"33 templates",tags:["OCR","Supabase","GitHub Actions"],href:"https://github.com/ryemso/cat_hero_boss_reward",linkLabel:"GitHub"}])
     : (key === "analyst" || key === "strategy")
       ? profile.projects.filter(p => p.koTitle !== "The Liquidation of Penny")
       : profile.projects;
@@ -758,10 +788,10 @@ function renderCopy(key) {
   const lotte = key === "lotte";
 
   document.getElementById("mainProjectSectionTitle").textContent =
-    lotte ? "LOTTE Hotel Challenge Fit" : strategy ? "Main Business Analytics Case" : en ? "Main Product Analytics Case" : "Main Product Analytics Case";
+    lotte ? "LOTTE Hotel DX · IT Project Planning" : strategy ? "Main Business Analytics Case" : en ? "Main Product Analytics Case" : "Main Product Analytics Case";
   document.getElementById("mainProjectSectionDesc").textContent =
     lotte
-      ? "브랜드·지점별 고객 데이터 통합과 통합 데이터 기반 맞춤 추천이라는 과제 목표에 맞춰, 실제로 수행한 관련 경험을 연결했습니다."
+      ? "IT 프로젝트 기획·일정·KPI·검증·문서 관리에 연결되는 실제 경험을 중심으로 구성했습니다."
       : strategy
         ? "프로젝트 목록보다 실제 비즈니스 질문과 분석 흐름을 먼저 보여줍니다."
         : en
@@ -774,13 +804,13 @@ function renderCopy(key) {
 
   document.getElementById("projectsTitle").textContent = en ? "Selected Projects" : "Selected Projects";
   document.getElementById("projectSectionDesc").textContent =
-    lotte ? "고객 데이터 통합·식별·분석·모델링과 가장 직접적으로 연결되는 프로젝트만 남겼습니다."
+    lotte ? "프로젝트 실행 구조, 모델 검증, 데이터 기반 의사결정 및 시스템 구현 경험을 선별했습니다."
     : en ? "Supporting projects that show breadth without diluting the main product-analytics identity."
        : "대표 Product Analytics 경험을 중심에 두고, 분석·모델링·구현 역량을 보여주는 프로젝트는 보조 사례로 압축했습니다.";
 
   document.getElementById("strengthsTitle").textContent = en ? "Skills I Use" : "Skills I Use";
   document.getElementById("strengthDesc").textContent =
-    lotte ? "데이터 통합·동일 고객 식별·고객 행동 분석·추천 데이터 분석과 연결되는 실제 사용 경험만 정리했습니다."
+    lotte ? "공고의 전문역량 다섯 가지에 실제 경험과 입사 후 배양 과제를 구분하여 연결했습니다."
     : en ? "Tools and methods are shown with what they were actually used for."
        : "상급/중상 같은 자기평가 대신 실제로 무엇을 할 수 있는지만 적었습니다.";
 
