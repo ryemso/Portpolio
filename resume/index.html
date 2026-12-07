@@ -166,7 +166,7 @@
   <button type="button" data-mode="growth" role="tab" aria-selected="false">Marketing / Growth</button>
   <button type="button" data-mode="ml" role="tab" aria-selected="false">Data Science / AI</button>
   <button type="button" data-mode="fde" role="tab" aria-selected="false">FDE · Forward Deployed</button>
-  <button type="button" data-mode="lotte" role="tab" aria-selected="false" hidden>LOTTE AX · Hotel</button>
+  <button type="button" data-mode="lotte" role="tab" aria-selected="false" hidden>LOTTE Hotel · DX</button>
   <button type="button" data-mode="mobidays" role="tab" aria-selected="false" hidden>MOBIDAYS · AI/AX</button>
  </nav>
  <main class="paper" id="resume">
@@ -342,15 +342,23 @@ const letters={
    "항만 선박 식별 AI 공모전에서는 표기가 다른 선박 기록을 표준 ID에 연결하는 Entity Matching 문제를 해결했습니다. 문자열 유사도 하나로는 후보를 안정적으로 구분하기 어려워 Normalization → Candidate Retrieval → Feature Engineering → Reranking으로 문제를 나눴고, E5·LightGBM·CatBoost·pairwise 실험을 적용해 Public 0.8011에서 0.9357까지 개선했습니다.\n\n점수 개선 과정에서도 같은 원본에서 파생된 데이터를 같은 그룹으로 묶고 동일 원본 참조를 막아 leakage를 줄였습니다. 모든 실험이 좋아진 것은 아니어서 실패·동률 실험도 남겨 다음 challenger의 근거로 사용했습니다. 모비데이즈 AI/AX에서도 프로토타입을 빠르게 만들되, 결과를 검증하고 오류와 사용자 피드백을 다음 개선으로 연결하는 방식으로 일하고 싶습니다."]
  ],
  lotte:[
-  ["파편화된 데이터를 하나의 고객 관점으로 연결하는 문제로 이해했습니다",
-   "롯데호텔 과제의 핵심은 여러 브랜드·지점에서 발생한 데이터를 단순히 한 테이블에 모으는 것이 아니라, 동일 고객을 신뢰할 수 있게 식별하고 고객의 거래·행동 이력을 하나의 관점으로 연결하는 것이라고 생각했습니다. 데이터가 통합되어도 고객 식별 기준이 흔들리거나 중복 집계가 발생하면 이후 세그먼트와 추천 역시 신뢰하기 어렵기 때문입니다.\n\n저는 호텔 고객 통합을 실제 운영한 경험이 있다고 주장하지 않습니다. 대신 DARE에서 여러 MongoDB 컬렉션의 사용자 로그 연결 구조를 확인한 경험, Olist에서 고객·주문·결제 테이블의 중복을 검증한 경험, 선박 Entity Matching에서 서로 다른 표기의 레코드를 표준 ID에 연결한 경험을 과제와 연결해 제안하고자 합니다."],
-  ["실제 서비스에서 데이터 원천과 연결 키를 다시 확인했습니다",
-   "DARE에서는 행동·결제·추천·초대 정보가 서로 다른 로그 구조에 나뉘어 있었습니다. 필요한 지표를 계산하기 위해 어떤 컬렉션과 필드가 실제 사용자와 연결되는지 확인하고, 운영 맥락과 맞지 않는 값이 나오면 사용한 원천을 다시 검증했습니다. Active User, 결제·재결제, 초대, 추천 노출 등 사용자 단위 지표는 이벤트 건수보다 Unique User와 기간 기준을 먼저 정했습니다.\n\n이 경험은 고객 통합에서도 같은 원칙이 필요하다고 생각하게 만들었습니다. 브랜드·지점별 데이터의 컬럼을 맞추는 것보다 먼저 식별 키의 신뢰도, 중복·누락, 한 고객이 여러 ID로 존재하는 경우를 확인해야 이후 고객 360 프로필이 의미를 가질 수 있습니다."],
-  ["동일 대상 식별 문제는 별도 AI 공모전에서 깊게 다뤘습니다",
-   "선박 식별 AI에서는 동일한 선박이 한글·영문·오탈자·축약·발음 차이로 서로 다른 레코드처럼 기록되는 문제를 해결했습니다. 이를 Normalization → Candidate Retrieval → Feature Combination → Reranking 단계로 나누고 문자열·발음·메타데이터·E5 임베딩을 결합해 표준 ID를 찾았습니다. Public 점수는 0.8011에서 0.9357까지 개선했습니다.\n\n물론 선박과 호텔 고객은 전혀 다른 도메인입니다. 다만 ‘서로 다른 표기로 기록된 동일 대상을 하나의 canonical ID에 연결한다’는 데이터 문제를 직접 다뤄봤다는 점에서 Identity Resolution 설계에 활용할 수 있는 경험이라고 봅니다. 실제 고객 데이터에서는 개인정보·동의·오매칭 비용 등 추가적인 제약을 별도로 고려해야 한다고 생각합니다."],
-  ["추천보다 먼저 고객 프로필과 노출 구조를 신뢰할 수 있어야 합니다",
-   "DARE에서 추천 모델 자체를 개발하거나 운영한 경험은 없습니다. 대신 추천 노출 로그를 사용자 단위로 재구성해 특정 사용자에게 노출이 편중되는지, 반복 노출을 제외했을 때 실제 후보군이 충분한지, 사용자별 조건 때문에 가용 후보가 얼마나 달라지는지를 분석했습니다. 이 과정에서 추천 품질은 모델 점수만이 아니라 고객 식별과 후보군 정의, 노출 정책의 영향을 크게 받는다는 점을 배웠습니다.\n\n롯데호텔 과제에서도 고객 통합 → 동일 고객 식별 → 고객 프로필 구성 → 추천 후보/상품 연결 → 결과 검증 순으로 접근하고 싶습니다. 통합 데이터가 신뢰할 수 있는 고객 관점으로 정리돼야 개인화 역시 설명 가능하고 운영 가능한 수준으로 발전할 수 있다고 생각합니다."]
- ]
+  [
+    "호텔 DX는 기술 도입보다 운영 목표를 먼저 정의하는 일이라고 생각합니다",
+    "IT 시스템은 도입 자체가 목적이 아니라 호텔 운영의 안정성과 고객 경험을 개선하기 위한 수단이라고 생각합니다. 국내외 직영·위탁 호텔의 운영 조건을 파악하고 공통 표준과 예외를 구분해야 신규 시스템도 지속적으로 운영할 수 있습니다. DARE에서 서비스 지표를 정의하고 운영 화면과 맞지 않는 값을 원천부터 재검증한 경험을 바탕으로 현업 요구와 IT 구현 사이의 기준을 명확하게 정리하겠습니다."
+  ],
+  [
+    "요구사항을 실행 가능한 단위로 나누고 검증합니다",
+    "My Little Office 개인 프로젝트에서 목표를 최대 6개 작업으로 분해하고 실행 상태, 승인, 오류, 충돌 검사, 백업과 결과 기록을 설계했습니다. 선박 식별 공모전에서는 가설별 실험을 비교하고 Public 점수를 0.8011에서 0.9357까지 개선했습니다. 기업 PM 실적은 아니지만 범위 정의, 우선순위 조정, KPI 검증과 문서화의 기반을 쌓았습니다. 입사 후에는 일정·담당자·산출물·위험을 명확히 관리하고 유관 부서와 의사결정 사항을 공유하겠습니다."
+  ],
+  [
+    "투자비와 운영비를 함께 고려하는 기획자로 성장하겠습니다",
+    "경영학 부전공과 Olist 팀 프로젝트의 관측 데이터 분석 경험을 토대로 기술적 가능성뿐 아니라 사업 타당성을 함께 검토하고자 합니다. 시스템 도입 시 초기 투자비, 계약·사용료, 클라우드 비용, 유지보수비를 구분하고 TCO 및 기대효과를 비교하겠습니다. 개인 프로젝트에서 Supabase와 GitHub Pages를 활용했지만 기업 클라우드 운영이나 IT 예산 집행 경험은 아직 없습니다. 실제 계약과 비용 데이터를 바탕으로 산정·검토 기준을 배우겠습니다."
+  ],
+  [
+    "신규 호텔 오픈에 필요한 협업과 인수인계를 체계화하겠습니다",
+    "신규 호텔의 Back System 구축에서는 운영 부서 요구사항, 파트너사 일정, 시스템 간 선행 의존성, 통합 테스트와 사용자 검수, 교육 및 인수인계가 함께 관리되어야 한다고 생각합니다. 동 주민센터 현장 지원과 인턴 경험에서 요청의 맥락을 파악하는 태도를 배웠으며, 개인 프로젝트의 검증·복구·기록 경험을 바탕으로 진행률과 주요 이슈, 의사결정 필요사항을 명확히 보고하는 DX 기획자가 되겠습니다."
+  ]
+]
 };
 
 function renderLetter(mode){
@@ -359,7 +367,7 @@ function renderLetter(mode){
   growth:"광고 성과에서 고객 행동까지, 실행과 측정을 연결합니다.",
   ml:"후보 생성·재순위·검증 구조를 나눠 복잡한 ML 문제를 해결합니다.",
   mobidays:"현업의 반복 업무를 관찰하고, 작동하는 AI 도구로 바꿉니다.",
-  lotte:"파편화된 고객 데이터를 연결하고, 신뢰할 수 있는 추천 기반을 설계합니다."
+  lotte:"현업의 요구를 IT 프로젝트로 구조화하고, 실행과 검증을 연결합니다."
  };
  document.getElementById("letterTitle").textContent=titles[mode]||titles.analyst;
  const items=document.getElementById("letterItems");
@@ -489,23 +497,47 @@ const modes={
   principle:"Observe work → Define the bottleneck → Build a small prototype → Connect data / API → Validate errors → Improve with feedback → Document & share"
  },
  lotte:{
-  label:"LOTTE AX Challenge · LOTTE Hotel",
-  headline:"파편화된 고객 데이터를 하나의 고객 관점으로 연결하고, 맞춤 추천의 기반을 설계합니다.",
-  summary:"롯데호텔의 브랜드·지점별 고객 데이터 통합 및 통합 데이터 기반 맞춤 추천 과제에 맞춰, 실제 서비스 로그 통합·사용자 단위 지표 정의·Entity Matching·추천 노출 분석 경험을 연결했습니다. 호텔 고객 통합을 이미 수행했다고 과장하지 않고, 제가 실제로 다룬 데이터 통합·식별·검증 문제를 과제 흐름에 맞춰 설명합니다.",
-  skills:["Customer Data Integration","Identity Resolution","MongoDB / SQL","Python","Recommendation Analytics","Data Validation"],
-  dare:[
-   "행동·결제·추천·초대 정보가 여러 MongoDB 컬렉션에 나뉘어 있을 때 필요한 식별자와 연결 필드를 확인하고 사용자 단위 데이터로 구성했습니다. 지표에 필요한 원천이 맞는지 운영 맥락과 함께 검증했습니다.",
-   "운영 화면과 맞지 않는 값이 나오면 사용한 원천과 필드 의미를 다시 확인한 뒤 재계산했습니다. 고객 통합에서도 컬럼을 합치는 것보다 동일 고객을 제대로 식별하고 중복·누락을 검증하는 단계가 먼저라고 생각합니다.",
-   "Active, 결제/재결제, 초대, 추천 노출 등 사용자 단위 지표를 기간·이벤트·Unique User 기준으로 정의했습니다. 고객 프로필을 만들 때도 어떤 행동을 하나의 고객 특성으로 볼지 기준을 먼저 고정하는 습관을 갖고 있습니다.",
-   "추천 모델 자체를 개발·운영한 경험은 없지만 추천 노출 로그를 사용자 단위로 재구성해 노출 편중과 후보군 커버리지를 분석했습니다. 추천 성과 이전에 고객 식별과 후보군 정의가 신뢰할 수 있는지를 먼저 점검했습니다."
+  "label": "LOTTE HOTEL · DX / IT Planning",
+  "headline": "현업 요구를 IT 프로젝트로 구조화하고, 실행·검증·보고를 연결합니다.",
+  "summary": "데이터사이언스 전공 및 경영학 부전공을 바탕으로 실제 서비스 데이터 검증, 개인 IT 시스템 기획·구현, 실험 KPI 관리와 문서화를 경험했습니다. 롯데호텔 DX 직무의 IT 프로젝트 기획, 표준 거버넌스, 예산 및 클라우드 기획, 신규 호텔 오픈 지원에 이러한 경험을 연결하고자 합니다.",
+  "skills": [
+    "IT Project Planning",
+    "KPI / Issue Tracking",
+    "Data Validation",
+    "Documentation",
+    "Python · MongoDB",
+    "SQLite · Supabase · GitHub Actions",
+    "CAPEX/OPEX · TCO (학습 관점)"
   ],
-  projects:[
-   ["Port Problem Solving · Entity Matching","다르게 기록된 항만 레코드를 표준 선박 ID에 연결하는 식별 문제를 다뤘습니다. 문자열·발음·메타데이터·E5 embedding으로 후보를 만들고 LightGBM/CatBoost reranking으로 최종 후보를 선택해 Public 0.8011 → 0.9357까지 개선했습니다. 호텔 고객과 도메인은 다르지만 ‘여러 표기의 동일 대상을 canonical ID로 연결한다’는 Identity Resolution 문제를 직접 다뤄본 기술적 경험입니다.","https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md"],
-   ["Olist Customer Data Analytics","고객·주문·품목·결제·리뷰·판매자 데이터를 결합하며 n:n join으로 주문이 중복 증식할 수 있는 문제를 확인했습니다. 분석 목적에 따라 order_id와 customer 단위를 다시 정의하고 고객 유지·배송 경험을 분석했습니다. 여러 지점·브랜드의 고객 데이터를 통합할 때도 분석 단위와 중복 검증이 먼저라는 관점으로 연결할 수 있습니다.","https://github.com/ryemso/olist-ecommerce-analytics"],
-   ["인지장애 경험 예측","불균형 데이터에서 문제의 오류 비용에 맞춰 평가 지표와 의사결정 임계값을 조정한 모델링 경험입니다. Recall을 높이는 동시에 Precision 하락을 함께 확인하며 하나의 수치만으로 모델을 판단하지 않았습니다. 호텔 추천에서도 추천 적중률뿐 아니라 고객 경험과 운영 비용을 함께 보는 평가 기준 설계가 필요하다는 관점으로 연결하고 있습니다.","https://github.com/ryemso/cognitive-impairment-prediction"]
+  "dare": [
+    "현업 분석 요청을 바탕으로 행동·결제·추천·초대 로그의 원천과 연결 필드를 확인하고 필요한 분석 기준을 정의했습니다.",
+    "Active User, 결제·재결제, 초대 및 추천 노출 지표의 기간·이벤트·Unique User 기준을 고정하고 운영 화면과 불일치하는 값을 재검증했습니다.",
+    "Amplitude Retention/Cohort와 MongoDB·Python 집계를 활용하여 데이터 기반 운영 점검을 지원하고, 반복 집계 보완 구조를 설계·검토했습니다."
   ],
-  principle:"Integrate → Identify → Profile → Recommend → Validate"
- }
+  "projects": [
+    [
+      "My Little Office",
+      "목표를 최대 6개 업무로 분해하는 실행 구조와 상태 관리·승인·충돌 검사·백업·결과 기록을 설계했습니다. 일부 모의 테스트를 포함한 개인 프로젝트로, 작업 배정 및 변경 관리의 기반을 보여줍니다.",
+      "https://github.com/ryemso/my_little_office"
+    ],
+    [
+      "Port Problem Solving · 선박 식별 AI",
+      "후보 생성과 재순위를 분리하고 실험별 성능·실행 시간·누수 위험을 비교했습니다. 일정 내 Public 0.8011 → 0.9357을 기록하고 실패 실험과 최종 모델 기록을 정리했습니다.",
+      "https://github.com/ryemso/Ryemso/blob/main/case-studies/port-vessel-matching/README.md"
+    ],
+    [
+      "Olist E-commerce Analytics",
+      "팀 프로젝트에서 주문·결제 중복을 검토하고 판매자·고객 유지·배송 지표를 분석했습니다. 관측 데이터 기반 대시보드와 사업 우선순위 도출 경험을 IT 투자 타당성 검토의 기반으로 연결합니다.",
+      "https://github.com/ryemso/olist-ecommerce-analytics"
+    ],
+    [
+      "Cat Hero · OCR 보상 기록/정산",
+      "이미지 인식, 사용자 검수, 데이터 저장, 웹/Windows형 구현을 연결했습니다. 33개 템플릿과 오류 수정 흐름을 설계하며 시스템 사용성과 데이터 품질을 함께 고려했습니다.",
+      "https://github.com/ryemso/cat_hero_boss_reward"
+    ]
+  ],
+  "principle": "Define Scope → Plan Milestones & Cost → Execute & Track → Validate → Report & Handover"
+}
 };
 
 function render(mode){
