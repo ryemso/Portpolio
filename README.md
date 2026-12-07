@@ -14,8 +14,10 @@ Data / Product Analytics, AI/ML, Forward Deployed Engineer(FDE) 경험을 직무
   https://ryemso.github.io/Portpolio/?ver=fde
 - **FDE 맞춤 이력서 + 자기소개서**  
   https://ryemso.github.io/Portpolio/resume/?view=fde
-- **LOTTE AX Challenge · LOTTE Hotel**  
+- **LOTTE Hotel · DX / IT Planning**  
   https://ryemso.github.io/Portpolio/?ver=lotte
+- **LOTTE Hotel DX 전용 이력서**  
+  https://ryemso.github.io/Portpolio/resume/?view=lotte
 - **Mobidays 36th Internship · AI/AX Resume**  
   https://ryemso.github.io/Portpolio/resume/?view=mobidays
 
@@ -32,7 +34,7 @@ Data / Product Analytics, AI/ML, Forward Deployed Engineer(FDE) 경험을 직무
 - `?ver=fde`  
   My Little Office AI 업무 실행 시스템을 Main Build Case로, Cat Hero·DARE·선박 식별 AI·Olist를 Supporting Implementation Cases로 배치. 고객사 배포 실적과 개인 프로젝트의 코드·테스트 범위를 구분
 - `?ver=lotte`  
-  롯데호텔의 브랜드·지점별 고객 데이터 통합 및 통합 데이터 기반 맞춤 추천 과제에 맞춰 DARE·Olist·Entity Matching 경험을 연결
+  롯데호텔 DX IT기획 직무에 맞춰 프로젝트 기획·KPI·거버넌스·투자비/클라우드 기획·Pre-Opening 관점으로 My Little Office·DARE·선박 식별·Olist·Cat Hero 경험을 연결
 
 ## FDE Portfolio · Evidence-backed Implementation
 
@@ -107,4 +109,4 @@ README.md
 - Heat Demand: AI 메인에서 보조 사례로 이동하고 Train-only Scaling / Sliding Window 범위를 유지
 - Hanwoo: 오래된 XGBoost·RealMLP·HanwooFormer 설명을 현재 저장소 기준 CatBoost + XGBoost / Public Macro-F1 0.219로 교정
 - The Liquidation of Penny: JavaScript 기반 게임 시스템, 이벤트 로깅, run 단위 분석, 자동 테스트를 현재 저장소 기준으로 반영
-- LOTTE AX Challenge 전용 버전은 일반 버전 탭에서 숨기고 `?ver=lotte` 직접 링크로만 접근
+- 롯데호텔 DX I'M전형 전용 버전은 일반 버전 탭에서 숨기고 `?ver=lotte` 직접 링크로만 접근
