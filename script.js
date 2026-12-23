@@ -303,6 +303,13 @@ const profile = {
   internships: {
     ko: [
       {
+        company: "동 주민센터",
+        role: "청년인턴 · 사회복지 행정 및 현장 운영 지원",
+        period: "2026.10.01 — 2026.12.11",
+        points: ["민원 응대 보조, 마음곳간 반찬 전달 및 물자 정리 등 지역 주민 대상 복지 업무를 지원했습니다."],
+        tags: ["Field Operations", "Resident Services", "Communication"]
+      },
+      {
         company: "데어",
         role: "데이터 분석 인턴",
         period: "2025.09 — 2025.09",
@@ -325,6 +332,13 @@ const profile = {
       }
     ],
     en: [
+      {
+        company: "Local Community Service Center",
+        role: "Youth Intern · Social Welfare Administration Support",
+        period: "Oct 1, 2026 — Dec 11, 2026",
+        points: ["Assisted with resident inquiries, meal-side-dish delivery through the local community welfare program, and supply organization."],
+        tags: ["Field Operations", "Resident Services", "Communication"]
+      },
       {
         company: "DARE",
         role: "Data Analysis Intern",
@@ -808,7 +822,7 @@ function renderCopy(key) {
 
   document.getElementById("experienceTitle").textContent = en ? "Work Experience" : "Work Experience";
   document.getElementById("experienceDesc").textContent =
-    en ? "Hands-on analysis experience with real service and customer data." : "학습 이력보다 실제 데이터로 무엇을 했는지 먼저 배치했습니다.";
+    en ? "Hands-on data analysis and community service operations experience." : "실제 데이터 분석과 지역 주민 대상 현장 운영 지원 경험입니다.";
 
   document.getElementById("projectsTitle").textContent = en ? "Selected Projects" : "Selected Projects";
   document.getElementById("projectSectionDesc").textContent =
